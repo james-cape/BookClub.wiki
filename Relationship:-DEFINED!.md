@@ -21,6 +21,7 @@ How we can use our strengths to overcome obstacles:
 Schedule Expectations (When are we available to work together and individually? What constraints do we have?):
 * James: I usually get to Turing around 8am and leave around 7:00pm. I also usually get on the computer when I get home. None of my hours are rigid, and I'm happy to come in earlier or stay later. I have about an hour or two obligation tomorrow (tuesday) after 4pm but am coming back to Turing.
 * Martin: Ideally, I would like to be home by 7 in the evening. My partner gets off work then, and I’d like time with him. That said, I work well in the mornings, and can get to school early if need-be. I’m also willing to work over the weekend.
+* Weekends: Arrive at 9am, leave by 6:30pm.
 
 Communication Expectations (How and often will we communicate? How do we keep lines of communication open? How will we make decisions as a team?):
 * James: I'd like to do a push/pull to master once per day so we keep working from a similar place if we split work up. I'm available any time - best is probably slack or text. Verbal and in person - it sounds like we'll have a lot of pair time.
